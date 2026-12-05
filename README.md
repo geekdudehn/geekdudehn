@@ -18,14 +18,12 @@ safeguards in place first.
 - [Blog](https://consultiply.ai/blog/): for business owners
 - [Resource Center](https://consultiply.ai/mip-resource-center/): guides for MSPs
 
-<!-- Add once the repositories are public:
 ## Projects
 
 - [smb-ai-playbook](https://github.com/geekdudehn/smb-ai-playbook): copyable kits for running AI in a
   small business: a 4-week pilot, agent onboarding, aftercare, prompts. Works with any assistant.
 - [client-proposal-kit](https://github.com/geekdudehn/client-proposal-kit): private, interactive client
   proposals with emailed-code sign-in. No dependencies.
--->
 
 ## Get in touch
 
